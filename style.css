@@ -50,12 +50,12 @@ nav a:hover {
     box-shadow: 0 3px 12px rgba(0,0,0,0.1);
 }
 
-.profile {
+ .profile.jpg {
     text-align: center;
     margin-bottom: 25px;
 }
 
-.profile img {
+.profile {
     width: 150px;
     height: 150px;
     object-fit: cover;
