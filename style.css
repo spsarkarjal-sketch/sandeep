@@ -22,11 +22,11 @@ body {
     background: linear-gradient(135deg, #17264b, #3157d5);
     color: white;
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 15px;
 }
 
 .header h1 {
-    font-size: 32px;
+    font-size: 34px;
 }
 
 /* NAVIGATION */
@@ -51,12 +51,12 @@ nav a:hover {
     color: #91aaff;
 }
 
-/* HERO SECTION */
+/* HOME PAGE */
 
 .hero {
-    background: linear-gradient(135deg, #e5eaff, #ffffff);
-    padding: 55px 20px;
+    background: linear-gradient(135deg, #e5eaff, white);
     text-align: center;
+    padding: 50px 20px;
 }
 
 .hero-content {
@@ -75,7 +75,7 @@ nav a:hover {
 
 .hero h1 {
     color: #17264b;
-    font-size: 32px;
+    font-size: 34px;
 }
 
 .hero h3 {
@@ -84,8 +84,13 @@ nav a:hover {
 }
 
 .hero p {
-    margin: 15px auto;
-    max-width: 600px;
+    max-width: 650px;
+    margin: 12px auto;
+}
+
+.usn {
+    font-weight: bold;
+    color: #3157d5;
 }
 
 /* BUTTONS */
@@ -103,18 +108,18 @@ nav a:hover {
 
 .btn:hover {
     background: #17264b;
-    transform: translateY(-2px);
+    transform: translateY(-3px);
 }
 
-/* CONTENT SECTIONS */
+/* SECTIONS */
 
 .section {
     background: white;
-    max-width: 900px;
+    max-width: 950px;
     margin: 30px auto;
     padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px #00000012;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
 }
 
 .section h2 {
@@ -126,12 +131,14 @@ nav a:hover {
 
 .section h3 {
     color: #17264b;
-    margin: 15px 0 8px;
+    margin: 15px 0;
 }
 
 .section p {
     margin: 10px 0;
 }
+
+/* BIODATA */
 
 .info {
     margin: 12px 0;
@@ -180,7 +187,7 @@ li {
 
 .project {
     background: #f4f6ff;
-    padding: 15px;
+    padding: 18px;
     border-left: 4px solid #3157d5;
     margin: 15px 0;
     border-radius: 6px;
@@ -188,23 +195,28 @@ li {
 
 /* LINKS */
 
-a {
+.section a {
     color: #3157d5;
+    overflow-wrap: anywhere;
 }
 
 /* QR CODE */
 
 .qr-area {
     text-align: center;
-    margin-top: 25px;
 }
 
 #qrcode {
     display: inline-block;
     padding: 12px;
+    margin: 20px;
     background: white;
     border: 1px solid #ddd;
-    margin: 15px;
+    border-radius: 10px;
+}
+
+#qrcode img {
+    display: block;
 }
 
 /* FOOTER */
@@ -222,7 +234,7 @@ footer {
 @media (max-width: 600px) {
 
     .header h1 {
-        font-size: 25px;
+        font-size: 26px;
     }
 
     nav a {
@@ -255,9 +267,10 @@ footer {
     }
 }
 
-/* PRINT */
+/* PRINT SETTINGS */
 
 @media print {
+
     nav, footer, .btn {
         display: none !important;
     }
