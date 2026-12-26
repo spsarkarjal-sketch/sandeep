@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Biodata and Resume</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f4f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #17264b;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #3157d5;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        h2 {
+            color: #3157d5;
+            border-bottom: 2px solid #3157d5;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+
+        .info {
+            margin-bottom: 12px;
+        }
+
+        .info strong {
+            display: inline-block;
+            width: 160px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #3157d5;
+        }
+
+        .github-btn {
+            display: inline-block;
+            background: #17264b;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .github-btn:hover {
+            background: #3157d5;
+        }
+
+        #qrcode {
+            margin: 15px 0;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #3157d5;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #17264b;
+        }
+
+        .print-btn {
+            display: block;
+            margin: 20px auto;
+        }
+
+        footer {
+            background: #17264b;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media(max-width:600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .info strong {
+                display: block;
+                width: auto;
+            }
+        }
+
+        @media print {
+            nav, button, footer {
+                display: none;
+            }
+
+            body {
+                background: white;
+            }
+
+            .section {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 contenteditable="true">Your Full Name</h1>
+        <p>Personal Biodata & Professional Resume</p>
+        <p>Computer Science and Engineering Student</p>
+    </header>
+
+    <nav>
+        <a href="#biodata">Biodata</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- PERSONAL BIODATA -->
+        <section class="section" id="biodata">
+            <h2>Personal Biodata</h2>
+
+            <div class="info">
+                <strong>Full Name:</strong>
+                <span contenteditable="true">Your Full Name</span>
+            </div>
+
+            <div class="info">
+                <strong>Date of Birth:</strong>
+                <span contenteditable="true">DD/MM/YYYY</span>
+            </div>
+
+            <div class="info">
+                <strong>Gender:</strong>
+                <span contenteditable="true">Your Details</span>
+            </div>
+
+            <div class="info">
+                <strong>Nationality:</strong>
+                <span contenteditable="true">Indian</span>
+            </div>
+
+            <div class="info">
+                <strong>Languages:</strong>
+                <span contenteditable="true">English, Kannada, Hindi</span>
+            </div>
+
+            <div class="info">
+                <strong>Address:</strong>
+                <span contenteditable="true">Your Address</span>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+            <h2>Educational Qualification</h2>
+
+            <ul>
+                <li contenteditable="true">
+                    B.E. / B.Tech - Computer Science and Engineering
+                    <br>College Name - Year
+                </li>
+
+                <li contenteditable="true">
+                    PUC / Class 12
+                    <br>College Name - Year
+                </li>
+
+                <li contenteditable="true">
+                    SSLC / Class 10
+                    <br>School Name - Year
+                </li>
+            </ul>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <h2>Technical Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>C Programming</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <h2>Projects</h2>
+
+            <h3 contenteditable="true">
+                Student Attendance Management System
+            </h3>
+
+            <p contenteditable="true">
+                A web-based project designed to manage
+                student attendance records digitally.
+            </p>
+
+            <br>
+
+            <h3 contenteditable="true">
+                Personal Portfolio Website
+            </h3>
+
+            <p contenteditable="true">
+                A personal website created using HTML,
+                CSS and JavaScript.
+            </p>
+        </section>
+
+        <!-- GITHUB -->
+        <section class="section">
+            <h2>GitHub Profile</h2>
+
+            <p>Visit my GitHub profile to view my projects and source code.</p>
+
+            <a class="github-btn"
+               href="https://github.com/yourusername"
+               target="_blank"
+               rel="noopener">
+                Visit My GitHub
+            </a>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <h2>Contact Information</h2>
+
+            <p><strong>Email:</strong>
+                <span contenteditable="true">your@email.com</span>
+            </p>
+
+            <p><strong>Phone:</strong>
+                <span contenteditable="true">+91 XXXXX XXXXX</span>
+            </p>
+
+            <p><strong>LinkedIn:</strong>
+                <a href="#" contenteditable="true">My LinkedIn</a>
+            </p>
+        </section>
+
+        <!-- QR CODE -->
+        <section class="section">
+            <h2>My QR Code</h2>
+
+            <p>Scan this QR code to visit my profile.</p>
+
+            <div id="qrcode"></div>
+
+            <input
+                type="url"
+                id="qrLink"
+                placeholder="Enter your website or GitHub URL"
+                value="https://github.com/yourusername"
+            >
+
+            <button onclick="generateQR()">
+                Generate QR Code
+            </button>
+        </section>
+
+        <button class="print-btn" onclick="window.print()">
+            Download / Print Resume as PDF
+        </button>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Biodata and Resume Website</p>
+    </footer>
+
+    <script>
+
+        function generateQR() {
+
+            let link = document.getElementById("qrLink").value.trim();
+
+            if (!link) {
+                alert("Please enter a valid URL");
+                return;
+            }
+
+            let qrContainer = document.getElementById("qrcode");
+
+            qrContainer.innerHTML = "";
+
+            new QRCode(qrContainer, {
+                text: link,
+                width: 150,
+                height: 150,
+                colorDark: "#000000",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+
+        // Generate QR code when website loads
+        generateQR();
+
+    </script>
+
+</body>
+</html>
