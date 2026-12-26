@@ -4,77 +4,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Sandeep | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
 <body>
 
 <header class="header">
-    <h1>My Personal Portfolio</h1>
-    <p>Biodata | Resume | Portfolio</p>
+    <h1>Sandeep's Portfolio</h1>
+    <p>Biodata | Resume | Personal Portfolio</p>
 </header>
 
 <nav>
     <a href="index.html">Home</a>
     <a href="biodata.html">Biodata</a>
     <a href="resume.html">Resume</a>
-    <a href="#contact">Contact</a>
 </nav>
 
 <section class="hero">
     <div class="hero-content">
-        <img src="images/profile.jpg" alt="My Profile Photo" class="profile-photo">
 
-        <h1>Your Full Name</h1>
+        <img src="images/profile.jpg"
+             alt="Sandeep Profile Photo"
+             class="profile-photo">
+
+        <h1>Sandeep</h1>
+
         <h3>Computer Science and Engineering Student</h3>
+
+        <p class="usn">USN: 2MM24CS057</p>
 
         <p>
             Welcome to my personal portfolio.
-            I am interested in programming, web development
+            I am a Computer Science and Engineering student
+            interested in programming, web development
             and learning new technologies.
         </p>
 
         <a class="btn" href="biodata.html">View Biodata</a>
+
         <a class="btn" href="resume.html">View Resume</a>
+
     </div>
 </section>
 
 <section class="section" id="contact">
-    <h2>Connect With Me</h2>
 
-    <p>Email: yourname@gmail.com</p>
+    <h2>Contact Information</h2>
+
+    <p><strong>Name:</strong> Sandeep</p>
+
+    <p><strong>USN:</strong> 2MM24CS057</p>
 
     <p>
-        GitHub:
-        <a href="https://github.com/yourusername"
-           target="_blank" rel="noopener">
-            Visit My GitHub Profile
+        <strong>Phone:</strong>
+        <a href="tel:7899009946">7899009946</a>
+    </p>
+
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:spsandeep8105@gmail.com">
+            spsandeep8105@gmail.com
         </a>
     </p>
 
-    <div class="qr-area">
-        <h3>Scan My Portfolio QR Code</h3>
-        <div id="qrcode"></div>
-        <p>Scan to visit my GitHub profile.</p>
-    </div>
+    <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/spsarkarjal-sketch"
+           target="_blank" rel="noopener">
+            spsarkarjal-sketch
+        </a>
+    </p>
+
+</section>
+
+<section class="section qr-area">
+
+    <h2>My GitHub QR Code</h2>
+
+    <p>Scan this QR code to visit my GitHub profile.</p>
+
+    <div id="qrcode"></div>
+
 </section>
 
 <footer>
-    <p>© <span id="year"></span> Your Full Name</p>
+    <p>© 2026 Sandeep | Personal Portfolio</p>
 </footer>
 
 <script>
-    document.getElementById("year").textContent =
-        new Date().getFullYear();
-
-    const githubURL = "https://github.com/yourusername";
+    const githubURL =
+        "https://github.com/spsarkarjal-sketch";
 
     if (window.QRCode) {
         new QRCode(document.getElementById("qrcode"), {
             text: githubURL,
             width: 150,
             height: 150,
+            colorDark: "#17264b",
+            colorLight: "#ffffff",
             correctLevel: QRCode.CorrectLevel.H
         });
     }
