@@ -1,8 +1,4 @@
 
-/* ==============================
-   GLOBAL STYLING
-============================== */
-
 * {
     margin: 0;
     padding: 0;
@@ -17,36 +13,26 @@ body {
     font-family: Arial, sans-serif;
     background: #f1f4f9;
     color: #222;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
-/* ==============================
-   HEADER
-============================== */
+/* HEADER */
 
-header {
+.header {
     background: linear-gradient(135deg, #17264b, #3157d5);
     color: white;
     text-align: center;
-    padding: 40px 20px;
+    padding: 30px 15px;
 }
 
-header h1 {
-    font-size: 38px;
-    margin-bottom: 10px;
+.header h1 {
+    font-size: 32px;
 }
 
-header p {
-    font-size: 16px;
-    margin: 5px 0;
-}
-
-/* ==============================
-   NAVIGATION BAR
-============================== */
+/* NAVIGATION */
 
 nav {
-    background: #3157d5;
+    background: #17264b;
     padding: 15px;
     text-align: center;
     position: sticky;
@@ -59,38 +45,76 @@ nav a {
     text-decoration: none;
     margin: 0 15px;
     font-weight: bold;
-    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #dce4ff;
+    color: #91aaff;
 }
 
-/* ==============================
-   MAIN CONTAINER
-============================== */
+/* HERO SECTION */
 
-.container {
-    max-width: 950px;
-    margin: 35px auto;
-    padding: 20px;
+.hero {
+    background: linear-gradient(135deg, #e5eaff, #ffffff);
+    padding: 55px 20px;
+    text-align: center;
 }
 
-/* ==============================
-   CONTENT SECTIONS
-============================== */
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.profile-photo {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #3157d5;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: #17264b;
+    font-size: 32px;
+}
+
+.hero h3 {
+    color: #3157d5;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 15px auto;
+    max-width: 600px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #3157d5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    margin: 10px 5px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #17264b;
+    transform: translateY(-2px);
+}
+
+/* CONTENT SECTIONS */
 
 .section {
     background: white;
-    padding: 28px;
-    margin-bottom: 25px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s;
-}
-
-.section:hover {
-    transform: translateY(-3px);
+    box-shadow: 0 4px 15px #00000012;
 }
 
 .section h2 {
@@ -98,197 +122,143 @@ nav a:hover {
     border-bottom: 2px solid #3157d5;
     padding-bottom: 10px;
     margin-bottom: 20px;
-    font-size: 24px;
 }
 
-/* ==============================
-   BIODATA DETAILS
-============================== */
+.section h3 {
+    color: #17264b;
+    margin: 15px 0 8px;
+}
+
+.section p {
+    margin: 10px 0;
+}
 
 .info {
-    margin-bottom: 15px;
-    font-size: 16px;
+    margin: 12px 0;
 }
 
 .info strong {
     display: inline-block;
-    width: 160px;
+    width: 170px;
     color: #17264b;
 }
 
-/* ==============================
-   EDUCATION & PROJECTS
-============================== */
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th {
+    background: #3157d5;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f1f4f9;
+}
+
+/* LISTS */
 
 ul {
     padding-left: 25px;
 }
 
 li {
-    margin-bottom: 12px;
+    margin: 8px 0;
 }
 
-h3 {
-    color: #17264b;
-    margin-bottom: 8px;
+/* PROJECTS */
+
+.project {
+    background: #f4f6ff;
+    padding: 15px;
+    border-left: 4px solid #3157d5;
+    margin: 15px 0;
+    border-radius: 6px;
 }
 
-/* ==============================
-   LINKS
-============================== */
+/* LINKS */
 
 a {
     color: #3157d5;
 }
 
-a:hover {
-    color: #17264b;
+/* QR CODE */
+
+.qr-area {
+    text-align: center;
+    margin-top: 25px;
 }
-
-/* ==============================
-   GITHUB BUTTON
-============================== */
-
-.github-btn {
-    display: inline-block;
-    background: #17264b;
-    color: white;
-    padding: 12px 22px;
-    text-decoration: none;
-    border-radius: 7px;
-    margin-top: 15px;
-    transition: 0.3s;
-}
-
-.github-btn:hover {
-    background: #3157d5;
-    color: white;
-    transform: scale(1.04);
-}
-
-/* ==============================
-   QR CODE
-============================== */
 
 #qrcode {
-    margin: 20px 0;
-    padding: 15px;
     display: inline-block;
+    padding: 12px;
     background: white;
     border: 1px solid #ddd;
-    border-radius: 10px;
+    margin: 15px;
 }
 
-#qrcode img {
-    display: block;
-}
-
-/* ==============================
-   INPUT FIELD
-============================== */
-
-input {
-    width: 100%;
-    padding: 13px;
-    margin: 12px 0;
-    border: 1px solid #ccc;
-    border-radius: 7px;
-    font-size: 15px;
-    outline: none;
-}
-
-input:focus {
-    border-color: #3157d5;
-    box-shadow: 0 0 5px #3157d555;
-}
-
-/* ==============================
-   BUTTONS
-============================== */
-
-button {
-    background: #3157d5;
-    color: white;
-    border: none;
-    padding: 13px 22px;
-    border-radius: 7px;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: #17264b;
-}
-
-/* ==============================
-   PRINT BUTTON
-============================== */
-
-.print-btn {
-    display: block;
-    margin: 25px auto;
-}
-
-/* ==============================
-   FOOTER
-============================== */
+/* FOOTER */
 
 footer {
     background: #17264b;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 20px;
     margin-top: 30px;
 }
 
-/* ==============================
-   MOBILE RESPONSIVE DESIGN
-============================== */
+/* MOBILE RESPONSIVE */
 
-@media screen and (max-width: 600px) {
+@media (max-width: 600px) {
 
-    header h1 {
-        font-size: 28px;
-    }
-
-    nav {
-        padding: 10px;
+    .header h1 {
+        font-size: 25px;
     }
 
     nav a {
         display: inline-block;
-        margin: 6px;
+        margin: 5px;
         font-size: 14px;
     }
 
-    .container {
-        padding: 12px;
+    .profile-photo {
+        width: 135px;
+        height: 135px;
     }
 
     .section {
-        padding: 20px;
-    }
-
-    .section h2 {
-        font-size: 21px;
+        margin: 15px;
+        padding: 18px;
     }
 
     .info strong {
         display: block;
         width: auto;
     }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
 }
 
-/* ==============================
-   PDF / PRINT SETTINGS
-============================== */
+/* PRINT */
 
 @media print {
-
-    nav,
-    button,
-    footer {
+    nav, footer, .btn {
         display: none !important;
     }
 
@@ -296,14 +266,8 @@ footer {
         background: white;
     }
 
-    .container {
-        margin: 0;
-        max-width: 100%;
-    }
-
     .section {
         box-shadow: none;
         border: 1px solid #ddd;
-        break-inside: avoid;
     }
 }
